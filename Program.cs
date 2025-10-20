@@ -1,5 +1,5 @@
 ﻿
-//ID: 2104005
+//ID: 2104005 (Abir Dey)
 
 using System;
 using System.Linq.Expressions;
@@ -11,7 +11,7 @@ namespace Assignment
     {
         static void Main(string[] args)
         {
-            List<object> medias=new List<object>();//list of objects to store all the media objects
+            List<object> medias = new List<object>();//list of objects to store all the media objects
 
             medias.Add(new Books("The Alchemist", 1988, "Adventure", "Paulo Coelho", 300, "English"));//adding objects to the list
             medias.Add(new Books("The Kite Runner", 2003, "Drama", "Khaled Hosseini", 400, "English"));
@@ -25,8 +25,8 @@ namespace Assignment
             medias.Add(new DVDs("The Shawshank Redemption", 1994, "Drama", 142, "Movie"));
             medias.Add(new DVDs("The Godfather", 1972, "Crime", 175, "Movie"));
             medias.Add(new DVDs("Avengers Endgame", 2019, "Action", 181, "Movie"));
-            medias.Add(new DVDs("Breaking Bad", 2008, "Drama",50*45 , "Series"));
-            medias.Add(new DVDs("Mindhunter", 2017, "Crime", 22*50, "Series"));
+            medias.Add(new DVDs("Breaking Bad", 2008, "Drama", 50 * 45, "Series"));
+            medias.Add(new DVDs("Mindhunter", 2017, "Crime", 22 * 50, "Series"));
             medias.Add(new DVDs("Chernobyl", 2019, "Drama", 330, "Series"));
 
             medias.Add(new CDs("The Dark Side of the Moon", 1973, "Rock", "Pink Floyd", "English"));
@@ -833,8 +833,8 @@ namespace Assignment
                     Console.WriteLine(e.Message);
                 }
             }
-                
-                
+
+
         }
     }
 }
